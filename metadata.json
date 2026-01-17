@@ -1,0 +1,9 @@
+{
+  "name": "Copy of AI Spy",
+  "description": "A high-performance AI-powered search engine leveraging Gemini 3 for real-time web grounding, image generation, and intelligent reasoning.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
